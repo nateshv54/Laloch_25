@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Dual-Mode Scraper & Local AI",
+  "version": "4.1",
+  "description": "Extracts visible tabular or textual data and uses an offline data analyst chatbot to query it.",
+  "permissions": ["activeTab", "scripting", "storage"],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
